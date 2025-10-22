@@ -1,0 +1,56 @@
+.fundraise-header {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  margin-bottom: 1.2rem;
+}
+.heart-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.fundraise-heading {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #222;
+}
+.fundraise-dropdown {
+  position: fixed;
+  top: 90px;
+  left: 50%;
+  transform: translateX(-50%);
+  min-width: 520px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.13);
+  padding: 2rem 2rem 1.5rem 2rem;
+  z-index: 1002;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.fundraise-grid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.3rem 2.2rem;
+}
+.fundraise-section {
+  padding: 0.7rem 1rem;
+  border-radius: 8px;
+  transition: background 0.18s;
+  cursor: pointer;
+}
+.fundraise-section:hover {
+  background: #f7fafc;
+}
+.fundraise-title {
+  font-weight: 600;
+  font-size: 1.08rem;
+  color: #222;
+  margin-bottom: 0.2rem;
+}
+.fundraise-desc {
+  color: #666;
+  font-size: 0.98rem;
+}

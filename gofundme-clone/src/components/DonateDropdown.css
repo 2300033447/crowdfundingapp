@@ -1,0 +1,43 @@
+.donate-dropdown {
+  position: fixed;
+  top: 90px;
+  left: 50%;
+  transform: translateX(-50%);
+  min-width: 340px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.13);
+  padding: 2rem 1.5rem 1.5rem 1.5rem;
+  z-index: 1002;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.heart-icon {
+  margin-bottom: 1.2rem;
+}
+.donate-sections {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+.donate-section {
+  padding: 0.7rem 1rem;
+  border-radius: 8px;
+  transition: background 0.18s;
+  cursor: pointer;
+}
+.donate-section:hover {
+  background: #f7fafc;
+}
+.donate-title {
+  font-weight: 600;
+  font-size: 1.08rem;
+  color: #222;
+  margin-bottom: 0.2rem;
+}
+.donate-desc {
+  color: #666;
+  font-size: 0.98rem;
+}

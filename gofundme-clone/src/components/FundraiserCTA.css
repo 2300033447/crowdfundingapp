@@ -1,0 +1,88 @@
+.fundraiser-cta-root {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 60vh;
+  width: 100%;
+  gap: 3.5rem;
+  padding: 2.5rem 3vw;
+  box-sizing: border-box;
+}
+
+.fundraiser-cta-box {
+  background: #fff;
+  border-radius: 22px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.10);
+  padding: 2.8rem 2.5rem 2.2rem 2.5rem;
+  min-width: 340px;
+  max-width: 420px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.fundraiser-cta-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #23272f;
+  margin-bottom: 1.1rem;
+  line-height: 1.2;
+}
+
+.fundraiser-cta-desc {
+  font-size: 1.13rem;
+  color: #444;
+  margin-bottom: 2.2rem;
+  line-height: 1.6;
+}
+
+.fundraiser-cta-btn {
+  background: #00b964;
+  color: #fff;
+  border: none;
+  border-radius: 999px;
+  padding: 0.95rem 2.2rem;
+  font-size: 1.13rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 2px 12px rgba(0,185,100,0.10);
+  transition: background 0.18s, box-shadow 0.18s, transform 0.13s;
+}
+.fundraiser-cta-btn:hover, .fundraiser-cta-btn:focus {
+  background: #009e56;
+  box-shadow: 0 4px 18px #b9f5d0;
+  transform: translateY(-2px) scale(1.04);
+}
+
+.fundraiser-cta-image-wrap {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 320px;
+}
+
+.fundraiser-cta-image {
+  max-width: 420px;
+  width: 100%;
+  border-radius: 18px;
+  box-shadow: 0 6px 32px rgba(0,0,0,0.13);
+  object-fit: cover;
+}
+
+@media (max-width: 900px) {
+  .fundraiser-cta-root {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 2.2rem;
+    padding: 2rem 2vw;
+  }
+  .fundraiser-cta-image-wrap {
+    min-width: 0;
+  }
+  .fundraiser-cta-box {
+    max-width: 100%;
+    min-width: 0;
+  }
+}
